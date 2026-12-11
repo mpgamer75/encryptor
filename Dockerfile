@@ -17,7 +17,7 @@
 # The base image tag is updated by Dependabot (.github/dependabot.yml); rebuild
 # regularly to pick up OpenSSL security fixes.
 # ==============================================================================
-FROM alpine:3.24
+FROM alpine:3.25
 
 LABEL org.opencontainers.image.title="Encryptor" \
       org.opencontainers.image.description="Authenticated file encryption and X.509 toolkit built on OpenSSL" \
